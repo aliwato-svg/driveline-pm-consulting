@@ -37,7 +37,7 @@
         if (!r.ok) throw new Error(r.status);
         f.reset();
         msg.textContent = data.type === 'checklist' ? 'Thanks! Check your inbox for the checklist.' : 'Thanks! I will reply within one working day.';
-      } catch (err) { msg.textContent = 'Sorry, that did not send. Please email hello@yourdomain.com.'; }
+      } catch (err) { msg.textContent = 'Sorry, that did not send. Please try again later.'; }
     });
   }
 }
